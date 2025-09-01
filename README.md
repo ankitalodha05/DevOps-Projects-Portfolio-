@@ -15,7 +15,7 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 - Deployed a Dockerized Python app on **AWS EKS with PostgreSQL**.
 - Configured **Prometheus + Grafana (via Helm)** for monitoring.
 - Integrated **Slack alerts** for pipeline notifications.
-👉 [View Project](./projects/cicd-pipeline-eks)
+👉 https://github.com/ankitalodha05/task-eks_terraform/tree/master/eks-cluster
 
 ---
 
@@ -50,8 +50,8 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 ---
 
 ## 📬 Contact
-- **LinkedIn**: [linkedin.com/in/ankita-lodha](https://linkedin.com/in/ankita-lodha)
-- **Blog**: [ankitalodha.hashnode.dev](https://ankitalodha.hashnode.dev)
+- **LinkedIn**: www.linkedin.com/in/ankitalodha05
+
 
 ---
 ⭐ *Actively learning & adding new projects to this portfolio.*
