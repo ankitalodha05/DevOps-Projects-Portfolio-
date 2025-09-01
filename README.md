@@ -1,47 +1,57 @@
-# DevOps Projects Portfolio 🚀
+# 🚀 Ankita Lodha – DevOps Portfolio
 
-Hi, I’m Ankita Lodha 👋  
-Aspiring DevOps & Cloud Engineer | AWS Certified Solutions Architect – Associate  
+Hi, I’m Ankita 👋  
+Aspiring **Cloud & DevOps Engineer** | AWS Certified Solutions Architect – Associate  
 
-This repo contains hands-on projects I’ve built while learning AWS, Kubernetes, Terraform, CI/CD, and automation.
+This repo highlights the projects I’ve worked on while learning DevOps, Cloud, and Automation.  
+My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.  
 
 ---
 
 ## 📌 Projects
 
-### 1. CI/CD Pipeline with Jenkins + AWS EKS
-- Built a Jenkins pipeline for a Flask app  
-- Automated Docker build → pushed to ECR → deployed on EKS  
-- Used Terraform to provision EKS cluster  
-👉 [View Project Folder](./cicd-eks-pipeline)
+### 1. End-to-End DevOps Pipeline
+- Built a CI/CD pipeline using **Jenkins, Terraform, and Ansible**.
+- Deployed a Dockerized Python app on **AWS EKS with PostgreSQL**.
+- Configured **Prometheus + Grafana (via Helm)** for monitoring.
+- Integrated **Slack alerts** for pipeline notifications.
+👉 [View Project](./projects/cicd-pipeline-eks)
 
 ---
 
-### 2. Infrastructure as Code with Terraform
-- Created AWS VPC, Subnets, EC2, RDS  
-- Wrote reusable Terraform modules  
-👉 [View Project Folder](./terraform-aws-infra)
+### 2. AWS Infrastructure with Terraform
+- Automated provisioning of **VPC, Subnets, EC2, RDS**.
+- Defined reusable **Terraform modules**.
+- Implemented IAM roles and security best practices.
+👉 [View Project](./projects/terraform-infra)
 
 ---
 
-### 3. Kubernetes Deployments
-- Nginx + Flask deployment with YAML manifests  
-- ConfigMaps, Secrets, and Ingress setup  
-👉 [View Project Folder](./kubernetes-deployments)
+### 3. Dynamic Scaling with Boto3 (Python)
+- Scripted dynamic scaling of **EC2 instances** using **Boto3**.
+- Added health checks and **SNS notifications**.
+- Improved resource efficiency and automated scaling.
+👉 [View Project](./projects/ec2-autoscaling-boto3)
 
 ---
 
-### 4. Monitoring Stack
-- Installed Prometheus + Grafana on EKS  
-- Configured dashboards for CPU/memory monitoring  
-👉 [View Project Folder](./monitoring-stack)
+### 4. Microservices Deployment with Docker
+- Containerized microservices and deployed on **AWS EC2**.
+- Used **Docker Compose** for orchestration.
+- Configured inter-service communication and secure networking.
+👉 [View Project](./projects/docker-microservices)
 
 ---
 
 ## 🏆 Certifications
-- AWS Certified Solutions Architect – Associate  
-- DevOps Course (Completed)  
+- AWS Certified Solutions Architect – Associate
+- DevOps Course (Completion)
 
 ---
 
-💡 *Actively learning & building more projects – follow along!*
+## 📬 Contact
+- **LinkedIn**: [linkedin.com/in/ankita-lodha](https://linkedin.com/in/ankita-lodha)
+- **Blog**: [ankitalodha.hashnode.dev](https://ankitalodha.hashnode.dev)
+
+---
+⭐ *Actively learning & adding new projects to this portfolio.*
