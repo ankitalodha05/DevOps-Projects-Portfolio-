@@ -15,7 +15,7 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 - Deployed a Dockerized Python app on **AWS EKS with PostgreSQL**.
 - Configured **Prometheus + Grafana (via Helm)** for monitoring.
 - Integrated **Slack alerts** for pipeline notifications.
-👉 https://github.com/ankitalodha05/task-eks_terraform/tree/master/eks-cluster
+👉 https://github.com/ankitalodha05/End-to-End-DevOps_Pipeline_for_a_Web_Application_CI-CD
 
 ---
 
@@ -23,7 +23,7 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 - Automated provisioning of **VPC, Subnets, EC2, RDS**.
 - Defined reusable **Terraform modules**.
 - Implemented IAM roles and security best practices.
-👉 [View Project](./projects/terraform-infra)
+👉 https://github.com/ankitalodha05/task-eks_terraform/tree/master/eks-cluster
 
 ---
 
@@ -31,7 +31,7 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 - Scripted dynamic scaling of **EC2 instances** using **Boto3**.
 - Added health checks and **SNS notifications**.
 - Improved resource efficiency and automated scaling.
-👉 [View Project](./projects/ec2-autoscaling-boto3)
+👉 https://github.com/ankitalodha05/HeroVired-MonitoringScaling-Automation
 
 ---
 
@@ -39,7 +39,7 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 - Containerized microservices and deployed on **AWS EC2**.
 - Used **Docker Compose** for orchestration.
 - Configured inter-service communication and secure networking.
-👉 [View Project](./projects/docker-microservices)
+👉 
 
 ---
 
@@ -50,8 +50,8 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 ---
 
 ## 📬 Contact
-- **LinkedIn**: www.linkedin.com/in/ankitalodha05
-
+- **LinkedIn**: [linkedin.com/in/ankita-lodha](https://linkedin.com/in/ankita-lodha)
+- **Blog**: [ankitalodha.hashnode.dev](https://ankitalodha.hashnode.dev)
 
 ---
 ⭐ *Actively learning & adding new projects to this portfolio.*
