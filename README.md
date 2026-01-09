@@ -52,6 +52,5 @@ My focus areas: **AWS, Terraform, Kubernetes, Docker, CI/CD, and Monitoring**.
 
 ##  Contact
 - **LinkedIn**: [linkedin.com/in/ankita-lodha](https://linkedin.com/in/ankita-lodha)
-- **Blog**: [ankitalodha.hashnode.dev](https://ankitalodha.hashnode.dev)
 
 ---
